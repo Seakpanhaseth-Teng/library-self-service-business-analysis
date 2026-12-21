@@ -1,0 +1,1321 @@
+book_id,title,category,loan_period_days
+1,Introduction to Programming,Computing,7
+2,"Introduction to Programming, Volume 2",Computing,7
+3,"Introduction to Programming, Volume 3",Computing,14
+4,Programming: Theory and Practice,Computing,14
+5,"Programming: Theory and Practice, Volume 2",Computing,14
+6,"Programming: Theory and Practice, Volume 3",Computing,14
+7,Essentials of Programming,Computing,7
+8,"Essentials of Programming, Volume 2",Computing,14
+9,"Essentials of Programming, Volume 3",Computing,7
+10,Programming in Southeast Asia,Computing,7
+11,"Programming in Southeast Asia, Volume 2",Computing,14
+12,"Programming in Southeast Asia, Volume 3",Computing,14
+13,Advanced Programming,Computing,14
+14,"Advanced Programming, Volume 2",Computing,7
+15,"Advanced Programming, Volume 3",Computing,14
+16,A Student Guide to Programming,Computing,7
+17,"A Student Guide to Programming, Volume 2",Computing,14
+18,"A Student Guide to Programming, Volume 3",Computing,14
+19,Programming Explained,Computing,14
+20,"Programming Explained, Volume 2",Computing,14
+21,"Programming Explained, Volume 3",Computing,14
+22,Principles of Programming,Computing,7
+23,"Principles of Programming, Volume 2",Computing,14
+24,"Principles of Programming, Volume 3",Computing,7
+25,Modern Programming,Computing,7
+26,"Modern Programming, Volume 2",Computing,7
+27,"Modern Programming, Volume 3",Computing,14
+28,Programming Workbook,Computing,7
+29,"Programming Workbook, Volume 2",Computing,14
+30,"Programming Workbook, Volume 3",Computing,7
+31,Introduction to Databases,Computing,7
+32,"Introduction to Databases, Volume 2",Computing,14
+33,"Introduction to Databases, Volume 3",Computing,7
+34,Databases: Theory and Practice,Computing,14
+35,"Databases: Theory and Practice, Volume 2",Computing,14
+36,"Databases: Theory and Practice, Volume 3",Computing,7
+37,Essentials of Databases,Computing,7
+38,"Essentials of Databases, Volume 2",Computing,14
+39,"Essentials of Databases, Volume 3",Computing,14
+40,Databases in Southeast Asia,Computing,7
+41,"Databases in Southeast Asia, Volume 2",Computing,14
+42,"Databases in Southeast Asia, Volume 3",Computing,14
+43,Advanced Databases,Computing,14
+44,"Advanced Databases, Volume 2",Computing,14
+45,"Advanced Databases, Volume 3",Computing,14
+46,A Student Guide to Databases,Computing,7
+47,"A Student Guide to Databases, Volume 2",Computing,7
+48,"A Student Guide to Databases, Volume 3",Computing,7
+49,Databases Explained,Computing,7
+50,"Databases Explained, Volume 2",Computing,14
+51,"Databases Explained, Volume 3",Computing,14
+52,Principles of Databases,Computing,14
+53,"Principles of Databases, Volume 2",Computing,14
+54,"Principles of Databases, Volume 3",Computing,7
+55,Modern Databases,Computing,7
+56,"Modern Databases, Volume 2",Computing,7
+57,"Modern Databases, Volume 3",Computing,14
+58,Databases Workbook,Computing,14
+59,"Databases Workbook, Volume 2",Computing,7
+60,"Databases Workbook, Volume 3",Computing,14
+61,Introduction to Networks,Computing,14
+62,"Introduction to Networks, Volume 2",Computing,14
+63,"Introduction to Networks, Volume 3",Computing,7
+64,Networks: Theory and Practice,Computing,7
+65,"Networks: Theory and Practice, Volume 2",Computing,14
+66,"Networks: Theory and Practice, Volume 3",Computing,14
+67,Essentials of Networks,Computing,14
+68,"Essentials of Networks, Volume 2",Computing,7
+69,"Essentials of Networks, Volume 3",Computing,7
+70,Networks in Southeast Asia,Computing,7
+71,"Networks in Southeast Asia, Volume 2",Computing,14
+72,"Networks in Southeast Asia, Volume 3",Computing,7
+73,Advanced Networks,Computing,14
+74,"Advanced Networks, Volume 2",Computing,14
+75,"Advanced Networks, Volume 3",Computing,7
+76,A Student Guide to Networks,Computing,14
+77,"A Student Guide to Networks, Volume 2",Computing,14
+78,"A Student Guide to Networks, Volume 3",Computing,14
+79,Networks Explained,Computing,14
+80,"Networks Explained, Volume 2",Computing,7
+81,"Networks Explained, Volume 3",Computing,14
+82,Principles of Networks,Computing,14
+83,"Principles of Networks, Volume 2",Computing,7
+84,"Principles of Networks, Volume 3",Computing,7
+85,Modern Networks,Computing,14
+86,"Modern Networks, Volume 2",Computing,14
+87,"Modern Networks, Volume 3",Computing,7
+88,Networks Workbook,Computing,7
+89,"Networks Workbook, Volume 2",Computing,14
+90,"Networks Workbook, Volume 3",Computing,7
+91,Introduction to Web Development,Computing,14
+92,"Introduction to Web Development, Volume 2",Computing,14
+93,"Introduction to Web Development, Volume 3",Computing,14
+94,Web Development: Theory and Practice,Computing,14
+95,"Web Development: Theory and Practice, Volume 2",Computing,7
+96,"Web Development: Theory and Practice, Volume 3",Computing,14
+97,Essentials of Web Development,Computing,14
+98,"Essentials of Web Development, Volume 2",Computing,14
+99,"Essentials of Web Development, Volume 3",Computing,7
+100,Web Development in Southeast Asia,Computing,14
+101,"Web Development in Southeast Asia, Volume 2",Computing,14
+102,"Web Development in Southeast Asia, Volume 3",Computing,14
+103,Advanced Web Development,Computing,14
+104,"Advanced Web Development, Volume 2",Computing,7
+105,"Advanced Web Development, Volume 3",Computing,7
+106,A Student Guide to Web Development,Computing,14
+107,"A Student Guide to Web Development, Volume 2",Computing,7
+108,"A Student Guide to Web Development, Volume 3",Computing,7
+109,Web Development Explained,Computing,14
+110,"Web Development Explained, Volume 2",Computing,14
+111,"Web Development Explained, Volume 3",Computing,14
+112,Principles of Web Development,Computing,7
+113,"Principles of Web Development, Volume 2",Computing,14
+114,"Principles of Web Development, Volume 3",Computing,14
+115,Modern Web Development,Computing,14
+116,"Modern Web Development, Volume 2",Computing,7
+117,"Modern Web Development, Volume 3",Computing,7
+118,Web Development Workbook,Computing,14
+119,"Web Development Workbook, Volume 2",Computing,14
+120,"Web Development Workbook, Volume 3",Computing,14
+121,Introduction to Operating Systems,Computing,7
+122,"Introduction to Operating Systems, Volume 2",Computing,14
+123,"Introduction to Operating Systems, Volume 3",Computing,14
+124,Operating Systems: Theory and Practice,Computing,14
+125,"Operating Systems: Theory and Practice, Volume 2",Computing,14
+126,"Operating Systems: Theory and Practice, Volume 3",Computing,14
+127,Essentials of Operating Systems,Computing,7
+128,"Essentials of Operating Systems, Volume 2",Computing,14
+129,"Essentials of Operating Systems, Volume 3",Computing,7
+130,Operating Systems in Southeast Asia,Computing,14
+131,"Operating Systems in Southeast Asia, Volume 2",Computing,7
+132,"Operating Systems in Southeast Asia, Volume 3",Computing,14
+133,Advanced Operating Systems,Computing,14
+134,"Advanced Operating Systems, Volume 2",Computing,14
+135,"Advanced Operating Systems, Volume 3",Computing,14
+136,A Student Guide to Operating Systems,Computing,7
+137,"A Student Guide to Operating Systems, Volume 2",Computing,7
+138,"A Student Guide to Operating Systems, Volume 3",Computing,14
+139,Operating Systems Explained,Computing,14
+140,"Operating Systems Explained, Volume 2",Computing,7
+141,"Operating Systems Explained, Volume 3",Computing,14
+142,Principles of Operating Systems,Computing,7
+143,"Principles of Operating Systems, Volume 2",Computing,7
+144,"Principles of Operating Systems, Volume 3",Computing,7
+145,Modern Operating Systems,Computing,14
+146,"Modern Operating Systems, Volume 2",Computing,7
+147,"Modern Operating Systems, Volume 3",Computing,14
+148,Operating Systems Workbook,Computing,7
+149,"Operating Systems Workbook, Volume 2",Computing,14
+150,"Operating Systems Workbook, Volume 3",Computing,14
+151,Introduction to Cyber Security,Computing,14
+152,"Introduction to Cyber Security, Volume 2",Computing,14
+153,"Introduction to Cyber Security, Volume 3",Computing,7
+154,Cyber Security: Theory and Practice,Computing,14
+155,"Cyber Security: Theory and Practice, Volume 2",Computing,14
+156,"Cyber Security: Theory and Practice, Volume 3",Computing,7
+157,Essentials of Cyber Security,Computing,14
+158,"Essentials of Cyber Security, Volume 2",Computing,14
+159,"Essentials of Cyber Security, Volume 3",Computing,14
+160,Cyber Security in Southeast Asia,Computing,14
+161,"Cyber Security in Southeast Asia, Volume 2",Computing,14
+162,"Cyber Security in Southeast Asia, Volume 3",Computing,7
+163,Advanced Cyber Security,Computing,7
+164,"Advanced Cyber Security, Volume 2",Computing,7
+165,"Advanced Cyber Security, Volume 3",Computing,7
+166,A Student Guide to Cyber Security,Computing,14
+167,"A Student Guide to Cyber Security, Volume 2",Computing,7
+168,"A Student Guide to Cyber Security, Volume 3",Computing,7
+169,Cyber Security Explained,Computing,7
+170,"Cyber Security Explained, Volume 2",Computing,14
+171,"Cyber Security Explained, Volume 3",Computing,14
+172,Principles of Cyber Security,Computing,7
+173,"Principles of Cyber Security, Volume 2",Computing,14
+174,"Principles of Cyber Security, Volume 3",Computing,7
+175,Modern Cyber Security,Computing,14
+176,"Modern Cyber Security, Volume 2",Computing,7
+177,"Modern Cyber Security, Volume 3",Computing,7
+178,Cyber Security Workbook,Computing,7
+179,"Cyber Security Workbook, Volume 2",Computing,7
+180,"Cyber Security Workbook, Volume 3",Computing,14
+181,Introduction to Data Analysis,Data and AI,7
+182,"Introduction to Data Analysis, Volume 2",Data and AI,14
+183,"Introduction to Data Analysis, Volume 3",Data and AI,14
+184,Data Analysis: Theory and Practice,Data and AI,14
+185,"Data Analysis: Theory and Practice, Volume 2",Data and AI,14
+186,"Data Analysis: Theory and Practice, Volume 3",Data and AI,14
+187,Essentials of Data Analysis,Data and AI,7
+188,"Essentials of Data Analysis, Volume 2",Data and AI,7
+189,"Essentials of Data Analysis, Volume 3",Data and AI,14
+190,Data Analysis in Southeast Asia,Data and AI,14
+191,"Data Analysis in Southeast Asia, Volume 2",Data and AI,7
+192,"Data Analysis in Southeast Asia, Volume 3",Data and AI,14
+193,Advanced Data Analysis,Data and AI,14
+194,"Advanced Data Analysis, Volume 2",Data and AI,14
+195,"Advanced Data Analysis, Volume 3",Data and AI,14
+196,A Student Guide to Data Analysis,Data and AI,14
+197,"A Student Guide to Data Analysis, Volume 2",Data and AI,14
+198,"A Student Guide to Data Analysis, Volume 3",Data and AI,14
+199,Data Analysis Explained,Data and AI,14
+200,"Data Analysis Explained, Volume 2",Data and AI,14
+201,"Data Analysis Explained, Volume 3",Data and AI,14
+202,Principles of Data Analysis,Data and AI,7
+203,"Principles of Data Analysis, Volume 2",Data and AI,14
+204,"Principles of Data Analysis, Volume 3",Data and AI,14
+205,Modern Data Analysis,Data and AI,14
+206,"Modern Data Analysis, Volume 2",Data and AI,7
+207,"Modern Data Analysis, Volume 3",Data and AI,7
+208,Data Analysis Workbook,Data and AI,14
+209,"Data Analysis Workbook, Volume 2",Data and AI,7
+210,"Data Analysis Workbook, Volume 3",Data and AI,14
+211,Introduction to Machine Learning,Data and AI,14
+212,"Introduction to Machine Learning, Volume 2",Data and AI,7
+213,"Introduction to Machine Learning, Volume 3",Data and AI,14
+214,Machine Learning: Theory and Practice,Data and AI,7
+215,"Machine Learning: Theory and Practice, Volume 2",Data and AI,14
+216,"Machine Learning: Theory and Practice, Volume 3",Data and AI,14
+217,Essentials of Machine Learning,Data and AI,7
+218,"Essentials of Machine Learning, Volume 2",Data and AI,7
+219,"Essentials of Machine Learning, Volume 3",Data and AI,7
+220,Machine Learning in Southeast Asia,Data and AI,7
+221,"Machine Learning in Southeast Asia, Volume 2",Data and AI,7
+222,"Machine Learning in Southeast Asia, Volume 3",Data and AI,14
+223,Advanced Machine Learning,Data and AI,7
+224,"Advanced Machine Learning, Volume 2",Data and AI,7
+225,"Advanced Machine Learning, Volume 3",Data and AI,7
+226,A Student Guide to Machine Learning,Data and AI,7
+227,"A Student Guide to Machine Learning, Volume 2",Data and AI,14
+228,"A Student Guide to Machine Learning, Volume 3",Data and AI,7
+229,Machine Learning Explained,Data and AI,7
+230,"Machine Learning Explained, Volume 2",Data and AI,7
+231,"Machine Learning Explained, Volume 3",Data and AI,14
+232,Principles of Machine Learning,Data and AI,7
+233,"Principles of Machine Learning, Volume 2",Data and AI,14
+234,"Principles of Machine Learning, Volume 3",Data and AI,14
+235,Modern Machine Learning,Data and AI,14
+236,"Modern Machine Learning, Volume 2",Data and AI,7
+237,"Modern Machine Learning, Volume 3",Data and AI,14
+238,Machine Learning Workbook,Data and AI,7
+239,"Machine Learning Workbook, Volume 2",Data and AI,14
+240,"Machine Learning Workbook, Volume 3",Data and AI,14
+241,Introduction to Statistics,Data and AI,7
+242,"Introduction to Statistics, Volume 2",Data and AI,14
+243,"Introduction to Statistics, Volume 3",Data and AI,14
+244,Statistics: Theory and Practice,Data and AI,14
+245,"Statistics: Theory and Practice, Volume 2",Data and AI,14
+246,"Statistics: Theory and Practice, Volume 3",Data and AI,14
+247,Essentials of Statistics,Data and AI,14
+248,"Essentials of Statistics, Volume 2",Data and AI,14
+249,"Essentials of Statistics, Volume 3",Data and AI,14
+250,Statistics in Southeast Asia,Data and AI,14
+251,"Statistics in Southeast Asia, Volume 2",Data and AI,14
+252,"Statistics in Southeast Asia, Volume 3",Data and AI,14
+253,Advanced Statistics,Data and AI,7
+254,"Advanced Statistics, Volume 2",Data and AI,7
+255,"Advanced Statistics, Volume 3",Data and AI,14
+256,A Student Guide to Statistics,Data and AI,14
+257,"A Student Guide to Statistics, Volume 2",Data and AI,7
+258,"A Student Guide to Statistics, Volume 3",Data and AI,14
+259,Statistics Explained,Data and AI,7
+260,"Statistics Explained, Volume 2",Data and AI,7
+261,"Statistics Explained, Volume 3",Data and AI,7
+262,Principles of Statistics,Data and AI,14
+263,"Principles of Statistics, Volume 2",Data and AI,14
+264,"Principles of Statistics, Volume 3",Data and AI,14
+265,Modern Statistics,Data and AI,14
+266,"Modern Statistics, Volume 2",Data and AI,7
+267,"Modern Statistics, Volume 3",Data and AI,14
+268,Statistics Workbook,Data and AI,14
+269,"Statistics Workbook, Volume 2",Data and AI,14
+270,"Statistics Workbook, Volume 3",Data and AI,14
+271,Introduction to Data Visualization,Data and AI,7
+272,"Introduction to Data Visualization, Volume 2",Data and AI,7
+273,"Introduction to Data Visualization, Volume 3",Data and AI,14
+274,Data Visualization: Theory and Practice,Data and AI,14
+275,"Data Visualization: Theory and Practice, Volume 2",Data and AI,7
+276,"Data Visualization: Theory and Practice, Volume 3",Data and AI,7
+277,Essentials of Data Visualization,Data and AI,14
+278,"Essentials of Data Visualization, Volume 2",Data and AI,7
+279,"Essentials of Data Visualization, Volume 3",Data and AI,14
+280,Data Visualization in Southeast Asia,Data and AI,7
+281,"Data Visualization in Southeast Asia, Volume 2",Data and AI,14
+282,"Data Visualization in Southeast Asia, Volume 3",Data and AI,14
+283,Advanced Data Visualization,Data and AI,7
+284,"Advanced Data Visualization, Volume 2",Data and AI,14
+285,"Advanced Data Visualization, Volume 3",Data and AI,7
+286,A Student Guide to Data Visualization,Data and AI,14
+287,"A Student Guide to Data Visualization, Volume 2",Data and AI,7
+288,"A Student Guide to Data Visualization, Volume 3",Data and AI,14
+289,Data Visualization Explained,Data and AI,7
+290,"Data Visualization Explained, Volume 2",Data and AI,7
+291,"Data Visualization Explained, Volume 3",Data and AI,14
+292,Principles of Data Visualization,Data and AI,14
+293,"Principles of Data Visualization, Volume 2",Data and AI,14
+294,"Principles of Data Visualization, Volume 3",Data and AI,14
+295,Modern Data Visualization,Data and AI,14
+296,"Modern Data Visualization, Volume 2",Data and AI,7
+297,"Modern Data Visualization, Volume 3",Data and AI,7
+298,Data Visualization Workbook,Data and AI,7
+299,"Data Visualization Workbook, Volume 2",Data and AI,14
+300,"Data Visualization Workbook, Volume 3",Data and AI,14
+301,Introduction to Business Intelligence,Data and AI,14
+302,"Introduction to Business Intelligence, Volume 2",Data and AI,14
+303,"Introduction to Business Intelligence, Volume 3",Data and AI,14
+304,Business Intelligence: Theory and Practice,Data and AI,14
+305,"Business Intelligence: Theory and Practice, Volume 2",Data and AI,14
+306,"Business Intelligence: Theory and Practice, Volume 3",Data and AI,7
+307,Essentials of Business Intelligence,Data and AI,14
+308,"Essentials of Business Intelligence, Volume 2",Data and AI,14
+309,"Essentials of Business Intelligence, Volume 3",Data and AI,7
+310,Business Intelligence in Southeast Asia,Data and AI,7
+311,"Business Intelligence in Southeast Asia, Volume 2",Data and AI,14
+312,"Business Intelligence in Southeast Asia, Volume 3",Data and AI,14
+313,Advanced Business Intelligence,Data and AI,14
+314,"Advanced Business Intelligence, Volume 2",Data and AI,14
+315,"Advanced Business Intelligence, Volume 3",Data and AI,7
+316,A Student Guide to Business Intelligence,Data and AI,14
+317,"A Student Guide to Business Intelligence, Volume 2",Data and AI,7
+318,"A Student Guide to Business Intelligence, Volume 3",Data and AI,14
+319,Business Intelligence Explained,Data and AI,14
+320,"Business Intelligence Explained, Volume 2",Data and AI,7
+321,"Business Intelligence Explained, Volume 3",Data and AI,14
+322,Principles of Business Intelligence,Data and AI,14
+323,"Principles of Business Intelligence, Volume 2",Data and AI,14
+324,"Principles of Business Intelligence, Volume 3",Data and AI,7
+325,Modern Business Intelligence,Data and AI,14
+326,"Modern Business Intelligence, Volume 2",Data and AI,7
+327,"Modern Business Intelligence, Volume 3",Data and AI,7
+328,Business Intelligence Workbook,Data and AI,14
+329,"Business Intelligence Workbook, Volume 2",Data and AI,14
+330,"Business Intelligence Workbook, Volume 3",Data and AI,14
+331,Introduction to Mechanics,Engineering,7
+332,"Introduction to Mechanics, Volume 2",Engineering,14
+333,"Introduction to Mechanics, Volume 3",Engineering,14
+334,Mechanics: Theory and Practice,Engineering,14
+335,"Mechanics: Theory and Practice, Volume 2",Engineering,14
+336,"Mechanics: Theory and Practice, Volume 3",Engineering,14
+337,Essentials of Mechanics,Engineering,14
+338,"Essentials of Mechanics, Volume 2",Engineering,7
+339,"Essentials of Mechanics, Volume 3",Engineering,14
+340,Mechanics in Southeast Asia,Engineering,7
+341,"Mechanics in Southeast Asia, Volume 2",Engineering,7
+342,"Mechanics in Southeast Asia, Volume 3",Engineering,14
+343,Advanced Mechanics,Engineering,14
+344,"Advanced Mechanics, Volume 2",Engineering,7
+345,"Advanced Mechanics, Volume 3",Engineering,14
+346,A Student Guide to Mechanics,Engineering,14
+347,"A Student Guide to Mechanics, Volume 2",Engineering,14
+348,"A Student Guide to Mechanics, Volume 3",Engineering,14
+349,Mechanics Explained,Engineering,14
+350,"Mechanics Explained, Volume 2",Engineering,14
+351,"Mechanics Explained, Volume 3",Engineering,14
+352,Principles of Mechanics,Engineering,14
+353,"Principles of Mechanics, Volume 2",Engineering,7
+354,"Principles of Mechanics, Volume 3",Engineering,14
+355,Modern Mechanics,Engineering,14
+356,"Modern Mechanics, Volume 2",Engineering,7
+357,"Modern Mechanics, Volume 3",Engineering,14
+358,Mechanics Workbook,Engineering,7
+359,"Mechanics Workbook, Volume 2",Engineering,14
+360,"Mechanics Workbook, Volume 3",Engineering,7
+361,Introduction to Circuits,Engineering,7
+362,"Introduction to Circuits, Volume 2",Engineering,7
+363,"Introduction to Circuits, Volume 3",Engineering,14
+364,Circuits: Theory and Practice,Engineering,14
+365,"Circuits: Theory and Practice, Volume 2",Engineering,14
+366,"Circuits: Theory and Practice, Volume 3",Engineering,14
+367,Essentials of Circuits,Engineering,7
+368,"Essentials of Circuits, Volume 2",Engineering,14
+369,"Essentials of Circuits, Volume 3",Engineering,14
+370,Circuits in Southeast Asia,Engineering,14
+371,"Circuits in Southeast Asia, Volume 2",Engineering,7
+372,"Circuits in Southeast Asia, Volume 3",Engineering,14
+373,Advanced Circuits,Engineering,14
+374,"Advanced Circuits, Volume 2",Engineering,14
+375,"Advanced Circuits, Volume 3",Engineering,14
+376,A Student Guide to Circuits,Engineering,14
+377,"A Student Guide to Circuits, Volume 2",Engineering,7
+378,"A Student Guide to Circuits, Volume 3",Engineering,14
+379,Circuits Explained,Engineering,7
+380,"Circuits Explained, Volume 2",Engineering,14
+381,"Circuits Explained, Volume 3",Engineering,14
+382,Principles of Circuits,Engineering,14
+383,"Principles of Circuits, Volume 2",Engineering,14
+384,"Principles of Circuits, Volume 3",Engineering,7
+385,Modern Circuits,Engineering,14
+386,"Modern Circuits, Volume 2",Engineering,14
+387,"Modern Circuits, Volume 3",Engineering,14
+388,Circuits Workbook,Engineering,7
+389,"Circuits Workbook, Volume 2",Engineering,7
+390,"Circuits Workbook, Volume 3",Engineering,14
+391,Introduction to Structures,Engineering,7
+392,"Introduction to Structures, Volume 2",Engineering,7
+393,"Introduction to Structures, Volume 3",Engineering,7
+394,Structures: Theory and Practice,Engineering,14
+395,"Structures: Theory and Practice, Volume 2",Engineering,14
+396,"Structures: Theory and Practice, Volume 3",Engineering,14
+397,Essentials of Structures,Engineering,7
+398,"Essentials of Structures, Volume 2",Engineering,14
+399,"Essentials of Structures, Volume 3",Engineering,7
+400,Structures in Southeast Asia,Engineering,14
+401,"Structures in Southeast Asia, Volume 2",Engineering,14
+402,"Structures in Southeast Asia, Volume 3",Engineering,7
+403,Advanced Structures,Engineering,14
+404,"Advanced Structures, Volume 2",Engineering,14
+405,"Advanced Structures, Volume 3",Engineering,14
+406,A Student Guide to Structures,Engineering,7
+407,"A Student Guide to Structures, Volume 2",Engineering,14
+408,"A Student Guide to Structures, Volume 3",Engineering,14
+409,Structures Explained,Engineering,14
+410,"Structures Explained, Volume 2",Engineering,14
+411,"Structures Explained, Volume 3",Engineering,14
+412,Principles of Structures,Engineering,7
+413,"Principles of Structures, Volume 2",Engineering,14
+414,"Principles of Structures, Volume 3",Engineering,14
+415,Modern Structures,Engineering,7
+416,"Modern Structures, Volume 2",Engineering,14
+417,"Modern Structures, Volume 3",Engineering,7
+418,Structures Workbook,Engineering,14
+419,"Structures Workbook, Volume 2",Engineering,7
+420,"Structures Workbook, Volume 3",Engineering,14
+421,Introduction to Materials,Engineering,7
+422,"Introduction to Materials, Volume 2",Engineering,7
+423,"Introduction to Materials, Volume 3",Engineering,14
+424,Materials: Theory and Practice,Engineering,14
+425,"Materials: Theory and Practice, Volume 2",Engineering,14
+426,"Materials: Theory and Practice, Volume 3",Engineering,7
+427,Essentials of Materials,Engineering,7
+428,"Essentials of Materials, Volume 2",Engineering,7
+429,"Essentials of Materials, Volume 3",Engineering,7
+430,Materials in Southeast Asia,Engineering,14
+431,"Materials in Southeast Asia, Volume 2",Engineering,7
+432,"Materials in Southeast Asia, Volume 3",Engineering,14
+433,Advanced Materials,Engineering,7
+434,"Advanced Materials, Volume 2",Engineering,7
+435,"Advanced Materials, Volume 3",Engineering,7
+436,A Student Guide to Materials,Engineering,14
+437,"A Student Guide to Materials, Volume 2",Engineering,7
+438,"A Student Guide to Materials, Volume 3",Engineering,14
+439,Materials Explained,Engineering,7
+440,"Materials Explained, Volume 2",Engineering,7
+441,"Materials Explained, Volume 3",Engineering,14
+442,Principles of Materials,Engineering,14
+443,"Principles of Materials, Volume 2",Engineering,7
+444,"Principles of Materials, Volume 3",Engineering,7
+445,Modern Materials,Engineering,7
+446,"Modern Materials, Volume 2",Engineering,7
+447,"Modern Materials, Volume 3",Engineering,14
+448,Materials Workbook,Engineering,14
+449,"Materials Workbook, Volume 2",Engineering,14
+450,"Materials Workbook, Volume 3",Engineering,7
+451,Introduction to Thermodynamics,Engineering,14
+452,"Introduction to Thermodynamics, Volume 2",Engineering,14
+453,"Introduction to Thermodynamics, Volume 3",Engineering,14
+454,Thermodynamics: Theory and Practice,Engineering,14
+455,"Thermodynamics: Theory and Practice, Volume 2",Engineering,14
+456,"Thermodynamics: Theory and Practice, Volume 3",Engineering,14
+457,Essentials of Thermodynamics,Engineering,7
+458,"Essentials of Thermodynamics, Volume 2",Engineering,14
+459,"Essentials of Thermodynamics, Volume 3",Engineering,14
+460,Thermodynamics in Southeast Asia,Engineering,14
+461,"Thermodynamics in Southeast Asia, Volume 2",Engineering,7
+462,"Thermodynamics in Southeast Asia, Volume 3",Engineering,14
+463,Advanced Thermodynamics,Engineering,7
+464,"Advanced Thermodynamics, Volume 2",Engineering,7
+465,"Advanced Thermodynamics, Volume 3",Engineering,14
+466,A Student Guide to Thermodynamics,Engineering,7
+467,"A Student Guide to Thermodynamics, Volume 2",Engineering,14
+468,"A Student Guide to Thermodynamics, Volume 3",Engineering,7
+469,Thermodynamics Explained,Engineering,7
+470,"Thermodynamics Explained, Volume 2",Engineering,14
+471,"Thermodynamics Explained, Volume 3",Engineering,14
+472,Principles of Thermodynamics,Engineering,7
+473,"Principles of Thermodynamics, Volume 2",Engineering,7
+474,"Principles of Thermodynamics, Volume 3",Engineering,7
+475,Modern Thermodynamics,Engineering,14
+476,"Modern Thermodynamics, Volume 2",Engineering,7
+477,"Modern Thermodynamics, Volume 3",Engineering,14
+478,Thermodynamics Workbook,Engineering,7
+479,"Thermodynamics Workbook, Volume 2",Engineering,7
+480,"Thermodynamics Workbook, Volume 3",Engineering,14
+481,Introduction to Surveying,Engineering,7
+482,"Introduction to Surveying, Volume 2",Engineering,14
+483,"Introduction to Surveying, Volume 3",Engineering,14
+484,Surveying: Theory and Practice,Engineering,14
+485,"Surveying: Theory and Practice, Volume 2",Engineering,7
+486,"Surveying: Theory and Practice, Volume 3",Engineering,14
+487,Essentials of Surveying,Engineering,14
+488,"Essentials of Surveying, Volume 2",Engineering,14
+489,"Essentials of Surveying, Volume 3",Engineering,14
+490,Surveying in Southeast Asia,Engineering,14
+491,"Surveying in Southeast Asia, Volume 2",Engineering,7
+492,"Surveying in Southeast Asia, Volume 3",Engineering,14
+493,Advanced Surveying,Engineering,14
+494,"Advanced Surveying, Volume 2",Engineering,7
+495,"Advanced Surveying, Volume 3",Engineering,14
+496,A Student Guide to Surveying,Engineering,14
+497,"A Student Guide to Surveying, Volume 2",Engineering,14
+498,"A Student Guide to Surveying, Volume 3",Engineering,7
+499,Surveying Explained,Engineering,14
+500,"Surveying Explained, Volume 2",Engineering,7
+501,"Surveying Explained, Volume 3",Engineering,7
+502,Principles of Surveying,Engineering,14
+503,"Principles of Surveying, Volume 2",Engineering,7
+504,"Principles of Surveying, Volume 3",Engineering,14
+505,Modern Surveying,Engineering,14
+506,"Modern Surveying, Volume 2",Engineering,14
+507,"Modern Surveying, Volume 3",Engineering,14
+508,Surveying Workbook,Engineering,14
+509,"Surveying Workbook, Volume 2",Engineering,14
+510,"Surveying Workbook, Volume 3",Engineering,7
+511,Introduction to Accounting,Business,14
+512,"Introduction to Accounting, Volume 2",Business,14
+513,"Introduction to Accounting, Volume 3",Business,14
+514,Accounting: Theory and Practice,Business,14
+515,"Accounting: Theory and Practice, Volume 2",Business,7
+516,"Accounting: Theory and Practice, Volume 3",Business,14
+517,Essentials of Accounting,Business,7
+518,"Essentials of Accounting, Volume 2",Business,14
+519,"Essentials of Accounting, Volume 3",Business,14
+520,Accounting in Southeast Asia,Business,14
+521,"Accounting in Southeast Asia, Volume 2",Business,14
+522,"Accounting in Southeast Asia, Volume 3",Business,14
+523,Advanced Accounting,Business,14
+524,"Advanced Accounting, Volume 2",Business,14
+525,"Advanced Accounting, Volume 3",Business,7
+526,A Student Guide to Accounting,Business,14
+527,"A Student Guide to Accounting, Volume 2",Business,7
+528,"A Student Guide to Accounting, Volume 3",Business,14
+529,Accounting Explained,Business,7
+530,"Accounting Explained, Volume 2",Business,7
+531,"Accounting Explained, Volume 3",Business,14
+532,Principles of Accounting,Business,7
+533,"Principles of Accounting, Volume 2",Business,7
+534,"Principles of Accounting, Volume 3",Business,14
+535,Modern Accounting,Business,7
+536,"Modern Accounting, Volume 2",Business,7
+537,"Modern Accounting, Volume 3",Business,14
+538,Accounting Workbook,Business,14
+539,"Accounting Workbook, Volume 2",Business,7
+540,"Accounting Workbook, Volume 3",Business,14
+541,Introduction to Marketing,Business,7
+542,"Introduction to Marketing, Volume 2",Business,7
+543,"Introduction to Marketing, Volume 3",Business,14
+544,Marketing: Theory and Practice,Business,7
+545,"Marketing: Theory and Practice, Volume 2",Business,7
+546,"Marketing: Theory and Practice, Volume 3",Business,14
+547,Essentials of Marketing,Business,14
+548,"Essentials of Marketing, Volume 2",Business,7
+549,"Essentials of Marketing, Volume 3",Business,7
+550,Marketing in Southeast Asia,Business,14
+551,"Marketing in Southeast Asia, Volume 2",Business,14
+552,"Marketing in Southeast Asia, Volume 3",Business,14
+553,Advanced Marketing,Business,7
+554,"Advanced Marketing, Volume 2",Business,14
+555,"Advanced Marketing, Volume 3",Business,14
+556,A Student Guide to Marketing,Business,7
+557,"A Student Guide to Marketing, Volume 2",Business,14
+558,"A Student Guide to Marketing, Volume 3",Business,7
+559,Marketing Explained,Business,14
+560,"Marketing Explained, Volume 2",Business,7
+561,"Marketing Explained, Volume 3",Business,14
+562,Principles of Marketing,Business,14
+563,"Principles of Marketing, Volume 2",Business,7
+564,"Principles of Marketing, Volume 3",Business,14
+565,Modern Marketing,Business,14
+566,"Modern Marketing, Volume 2",Business,14
+567,"Modern Marketing, Volume 3",Business,7
+568,Marketing Workbook,Business,7
+569,"Marketing Workbook, Volume 2",Business,14
+570,"Marketing Workbook, Volume 3",Business,7
+571,Introduction to Finance,Business,7
+572,"Introduction to Finance, Volume 2",Business,7
+573,"Introduction to Finance, Volume 3",Business,14
+574,Finance: Theory and Practice,Business,14
+575,"Finance: Theory and Practice, Volume 2",Business,7
+576,"Finance: Theory and Practice, Volume 3",Business,14
+577,Essentials of Finance,Business,14
+578,"Essentials of Finance, Volume 2",Business,7
+579,"Essentials of Finance, Volume 3",Business,14
+580,Finance in Southeast Asia,Business,14
+581,"Finance in Southeast Asia, Volume 2",Business,7
+582,"Finance in Southeast Asia, Volume 3",Business,7
+583,Advanced Finance,Business,14
+584,"Advanced Finance, Volume 2",Business,7
+585,"Advanced Finance, Volume 3",Business,7
+586,A Student Guide to Finance,Business,14
+587,"A Student Guide to Finance, Volume 2",Business,14
+588,"A Student Guide to Finance, Volume 3",Business,14
+589,Finance Explained,Business,14
+590,"Finance Explained, Volume 2",Business,7
+591,"Finance Explained, Volume 3",Business,14
+592,Principles of Finance,Business,7
+593,"Principles of Finance, Volume 2",Business,14
+594,"Principles of Finance, Volume 3",Business,7
+595,Modern Finance,Business,14
+596,"Modern Finance, Volume 2",Business,14
+597,"Modern Finance, Volume 3",Business,7
+598,Finance Workbook,Business,14
+599,"Finance Workbook, Volume 2",Business,7
+600,"Finance Workbook, Volume 3",Business,14
+601,Introduction to Management,Business,14
+602,"Introduction to Management, Volume 2",Business,7
+603,"Introduction to Management, Volume 3",Business,7
+604,Management: Theory and Practice,Business,14
+605,"Management: Theory and Practice, Volume 2",Business,14
+606,"Management: Theory and Practice, Volume 3",Business,14
+607,Essentials of Management,Business,14
+608,"Essentials of Management, Volume 2",Business,14
+609,"Essentials of Management, Volume 3",Business,14
+610,Management in Southeast Asia,Business,7
+611,"Management in Southeast Asia, Volume 2",Business,14
+612,"Management in Southeast Asia, Volume 3",Business,14
+613,Advanced Management,Business,14
+614,"Advanced Management, Volume 2",Business,7
+615,"Advanced Management, Volume 3",Business,14
+616,A Student Guide to Management,Business,7
+617,"A Student Guide to Management, Volume 2",Business,14
+618,"A Student Guide to Management, Volume 3",Business,14
+619,Management Explained,Business,14
+620,"Management Explained, Volume 2",Business,14
+621,"Management Explained, Volume 3",Business,7
+622,Principles of Management,Business,14
+623,"Principles of Management, Volume 2",Business,7
+624,"Principles of Management, Volume 3",Business,14
+625,Modern Management,Business,14
+626,"Modern Management, Volume 2",Business,7
+627,"Modern Management, Volume 3",Business,14
+628,Management Workbook,Business,7
+629,"Management Workbook, Volume 2",Business,14
+630,"Management Workbook, Volume 3",Business,14
+631,Introduction to Economics,Business,7
+632,"Introduction to Economics, Volume 2",Business,14
+633,"Introduction to Economics, Volume 3",Business,14
+634,Economics: Theory and Practice,Business,7
+635,"Economics: Theory and Practice, Volume 2",Business,7
+636,"Economics: Theory and Practice, Volume 3",Business,14
+637,Essentials of Economics,Business,14
+638,"Essentials of Economics, Volume 2",Business,14
+639,"Essentials of Economics, Volume 3",Business,14
+640,Economics in Southeast Asia,Business,7
+641,"Economics in Southeast Asia, Volume 2",Business,14
+642,"Economics in Southeast Asia, Volume 3",Business,7
+643,Advanced Economics,Business,7
+644,"Advanced Economics, Volume 2",Business,7
+645,"Advanced Economics, Volume 3",Business,7
+646,A Student Guide to Economics,Business,14
+647,"A Student Guide to Economics, Volume 2",Business,7
+648,"A Student Guide to Economics, Volume 3",Business,7
+649,Economics Explained,Business,14
+650,"Economics Explained, Volume 2",Business,14
+651,"Economics Explained, Volume 3",Business,14
+652,Principles of Economics,Business,14
+653,"Principles of Economics, Volume 2",Business,14
+654,"Principles of Economics, Volume 3",Business,14
+655,Modern Economics,Business,7
+656,"Modern Economics, Volume 2",Business,7
+657,"Modern Economics, Volume 3",Business,14
+658,Economics Workbook,Business,7
+659,"Economics Workbook, Volume 2",Business,7
+660,"Economics Workbook, Volume 3",Business,14
+661,Introduction to Supply Chains,Business,14
+662,"Introduction to Supply Chains, Volume 2",Business,14
+663,"Introduction to Supply Chains, Volume 3",Business,7
+664,Supply Chains: Theory and Practice,Business,14
+665,"Supply Chains: Theory and Practice, Volume 2",Business,7
+666,"Supply Chains: Theory and Practice, Volume 3",Business,14
+667,Essentials of Supply Chains,Business,7
+668,"Essentials of Supply Chains, Volume 2",Business,7
+669,"Essentials of Supply Chains, Volume 3",Business,14
+670,Supply Chains in Southeast Asia,Business,14
+671,"Supply Chains in Southeast Asia, Volume 2",Business,7
+672,"Supply Chains in Southeast Asia, Volume 3",Business,7
+673,Advanced Supply Chains,Business,14
+674,"Advanced Supply Chains, Volume 2",Business,7
+675,"Advanced Supply Chains, Volume 3",Business,14
+676,A Student Guide to Supply Chains,Business,14
+677,"A Student Guide to Supply Chains, Volume 2",Business,7
+678,"A Student Guide to Supply Chains, Volume 3",Business,14
+679,Supply Chains Explained,Business,14
+680,"Supply Chains Explained, Volume 2",Business,14
+681,"Supply Chains Explained, Volume 3",Business,14
+682,Principles of Supply Chains,Business,14
+683,"Principles of Supply Chains, Volume 2",Business,14
+684,"Principles of Supply Chains, Volume 3",Business,14
+685,Modern Supply Chains,Business,7
+686,"Modern Supply Chains, Volume 2",Business,14
+687,"Modern Supply Chains, Volume 3",Business,7
+688,Supply Chains Workbook,Business,14
+689,"Supply Chains Workbook, Volume 2",Business,7
+690,"Supply Chains Workbook, Volume 3",Business,7
+691,Introduction to Contract Law,Law,14
+692,"Introduction to Contract Law, Volume 2",Law,7
+693,"Introduction to Contract Law, Volume 3",Law,14
+694,Contract Law: Theory and Practice,Law,7
+695,"Contract Law: Theory and Practice, Volume 2",Law,14
+696,"Contract Law: Theory and Practice, Volume 3",Law,14
+697,Essentials of Contract Law,Law,14
+698,"Essentials of Contract Law, Volume 2",Law,7
+699,"Essentials of Contract Law, Volume 3",Law,14
+700,Contract Law in Southeast Asia,Law,7
+701,"Contract Law in Southeast Asia, Volume 2",Law,7
+702,"Contract Law in Southeast Asia, Volume 3",Law,14
+703,Advanced Contract Law,Law,14
+704,"Advanced Contract Law, Volume 2",Law,14
+705,"Advanced Contract Law, Volume 3",Law,14
+706,A Student Guide to Contract Law,Law,7
+707,"A Student Guide to Contract Law, Volume 2",Law,14
+708,"A Student Guide to Contract Law, Volume 3",Law,7
+709,Contract Law Explained,Law,7
+710,"Contract Law Explained, Volume 2",Law,14
+711,"Contract Law Explained, Volume 3",Law,14
+712,Principles of Contract Law,Law,7
+713,"Principles of Contract Law, Volume 2",Law,14
+714,"Principles of Contract Law, Volume 3",Law,7
+715,Modern Contract Law,Law,14
+716,"Modern Contract Law, Volume 2",Law,14
+717,"Modern Contract Law, Volume 3",Law,7
+718,Contract Law Workbook,Law,7
+719,"Contract Law Workbook, Volume 2",Law,7
+720,"Contract Law Workbook, Volume 3",Law,7
+721,Introduction to Civil Law,Law,14
+722,"Introduction to Civil Law, Volume 2",Law,14
+723,"Introduction to Civil Law, Volume 3",Law,7
+724,Civil Law: Theory and Practice,Law,14
+725,"Civil Law: Theory and Practice, Volume 2",Law,14
+726,"Civil Law: Theory and Practice, Volume 3",Law,14
+727,Essentials of Civil Law,Law,14
+728,"Essentials of Civil Law, Volume 2",Law,7
+729,"Essentials of Civil Law, Volume 3",Law,7
+730,Civil Law in Southeast Asia,Law,7
+731,"Civil Law in Southeast Asia, Volume 2",Law,14
+732,"Civil Law in Southeast Asia, Volume 3",Law,14
+733,Advanced Civil Law,Law,7
+734,"Advanced Civil Law, Volume 2",Law,14
+735,"Advanced Civil Law, Volume 3",Law,14
+736,A Student Guide to Civil Law,Law,7
+737,"A Student Guide to Civil Law, Volume 2",Law,14
+738,"A Student Guide to Civil Law, Volume 3",Law,14
+739,Civil Law Explained,Law,7
+740,"Civil Law Explained, Volume 2",Law,14
+741,"Civil Law Explained, Volume 3",Law,7
+742,Principles of Civil Law,Law,7
+743,"Principles of Civil Law, Volume 2",Law,14
+744,"Principles of Civil Law, Volume 3",Law,14
+745,Modern Civil Law,Law,14
+746,"Modern Civil Law, Volume 2",Law,7
+747,"Modern Civil Law, Volume 3",Law,14
+748,Civil Law Workbook,Law,14
+749,"Civil Law Workbook, Volume 2",Law,14
+750,"Civil Law Workbook, Volume 3",Law,7
+751,Introduction to Public Policy,Law,14
+752,"Introduction to Public Policy, Volume 2",Law,7
+753,"Introduction to Public Policy, Volume 3",Law,14
+754,Public Policy: Theory and Practice,Law,7
+755,"Public Policy: Theory and Practice, Volume 2",Law,7
+756,"Public Policy: Theory and Practice, Volume 3",Law,14
+757,Essentials of Public Policy,Law,7
+758,"Essentials of Public Policy, Volume 2",Law,14
+759,"Essentials of Public Policy, Volume 3",Law,7
+760,Public Policy in Southeast Asia,Law,14
+761,"Public Policy in Southeast Asia, Volume 2",Law,7
+762,"Public Policy in Southeast Asia, Volume 3",Law,7
+763,Advanced Public Policy,Law,7
+764,"Advanced Public Policy, Volume 2",Law,7
+765,"Advanced Public Policy, Volume 3",Law,14
+766,A Student Guide to Public Policy,Law,7
+767,"A Student Guide to Public Policy, Volume 2",Law,7
+768,"A Student Guide to Public Policy, Volume 3",Law,7
+769,Public Policy Explained,Law,14
+770,"Public Policy Explained, Volume 2",Law,7
+771,"Public Policy Explained, Volume 3",Law,14
+772,Principles of Public Policy,Law,7
+773,"Principles of Public Policy, Volume 2",Law,7
+774,"Principles of Public Policy, Volume 3",Law,14
+775,Modern Public Policy,Law,14
+776,"Modern Public Policy, Volume 2",Law,14
+777,"Modern Public Policy, Volume 3",Law,7
+778,Public Policy Workbook,Law,7
+779,"Public Policy Workbook, Volume 2",Law,14
+780,"Public Policy Workbook, Volume 3",Law,14
+781,Introduction to International Law,Law,14
+782,"Introduction to International Law, Volume 2",Law,14
+783,"Introduction to International Law, Volume 3",Law,7
+784,International Law: Theory and Practice,Law,14
+785,"International Law: Theory and Practice, Volume 2",Law,14
+786,"International Law: Theory and Practice, Volume 3",Law,7
+787,Essentials of International Law,Law,14
+788,"Essentials of International Law, Volume 2",Law,7
+789,"Essentials of International Law, Volume 3",Law,14
+790,International Law in Southeast Asia,Law,14
+791,"International Law in Southeast Asia, Volume 2",Law,7
+792,"International Law in Southeast Asia, Volume 3",Law,14
+793,Advanced International Law,Law,14
+794,"Advanced International Law, Volume 2",Law,7
+795,"Advanced International Law, Volume 3",Law,7
+796,A Student Guide to International Law,Law,14
+797,"A Student Guide to International Law, Volume 2",Law,14
+798,"A Student Guide to International Law, Volume 3",Law,7
+799,International Law Explained,Law,14
+800,"International Law Explained, Volume 2",Law,14
+801,"International Law Explained, Volume 3",Law,14
+802,Principles of International Law,Law,14
+803,"Principles of International Law, Volume 2",Law,14
+804,"Principles of International Law, Volume 3",Law,7
+805,Modern International Law,Law,7
+806,"Modern International Law, Volume 2",Law,7
+807,"Modern International Law, Volume 3",Law,7
+808,International Law Workbook,Law,7
+809,"International Law Workbook, Volume 2",Law,7
+810,"International Law Workbook, Volume 3",Law,14
+811,Introduction to English Grammar,Languages,14
+812,"Introduction to English Grammar, Volume 2",Languages,7
+813,"Introduction to English Grammar, Volume 3",Languages,14
+814,English Grammar: Theory and Practice,Languages,14
+815,"English Grammar: Theory and Practice, Volume 2",Languages,7
+816,"English Grammar: Theory and Practice, Volume 3",Languages,14
+817,Essentials of English Grammar,Languages,14
+818,"Essentials of English Grammar, Volume 2",Languages,7
+819,"Essentials of English Grammar, Volume 3",Languages,14
+820,English Grammar in Southeast Asia,Languages,7
+821,"English Grammar in Southeast Asia, Volume 2",Languages,14
+822,"English Grammar in Southeast Asia, Volume 3",Languages,7
+823,Advanced English Grammar,Languages,7
+824,"Advanced English Grammar, Volume 2",Languages,7
+825,"Advanced English Grammar, Volume 3",Languages,7
+826,A Student Guide to English Grammar,Languages,14
+827,"A Student Guide to English Grammar, Volume 2",Languages,7
+828,"A Student Guide to English Grammar, Volume 3",Languages,14
+829,English Grammar Explained,Languages,14
+830,"English Grammar Explained, Volume 2",Languages,14
+831,"English Grammar Explained, Volume 3",Languages,7
+832,Principles of English Grammar,Languages,7
+833,"Principles of English Grammar, Volume 2",Languages,14
+834,"Principles of English Grammar, Volume 3",Languages,7
+835,Modern English Grammar,Languages,14
+836,"Modern English Grammar, Volume 2",Languages,7
+837,"Modern English Grammar, Volume 3",Languages,14
+838,English Grammar Workbook,Languages,14
+839,"English Grammar Workbook, Volume 2",Languages,14
+840,"English Grammar Workbook, Volume 3",Languages,7
+841,Introduction to Academic Writing,Languages,7
+842,"Introduction to Academic Writing, Volume 2",Languages,14
+843,"Introduction to Academic Writing, Volume 3",Languages,14
+844,Academic Writing: Theory and Practice,Languages,14
+845,"Academic Writing: Theory and Practice, Volume 2",Languages,7
+846,"Academic Writing: Theory and Practice, Volume 3",Languages,14
+847,Essentials of Academic Writing,Languages,14
+848,"Essentials of Academic Writing, Volume 2",Languages,7
+849,"Essentials of Academic Writing, Volume 3",Languages,14
+850,Academic Writing in Southeast Asia,Languages,7
+851,"Academic Writing in Southeast Asia, Volume 2",Languages,14
+852,"Academic Writing in Southeast Asia, Volume 3",Languages,14
+853,Advanced Academic Writing,Languages,7
+854,"Advanced Academic Writing, Volume 2",Languages,14
+855,"Advanced Academic Writing, Volume 3",Languages,7
+856,A Student Guide to Academic Writing,Languages,14
+857,"A Student Guide to Academic Writing, Volume 2",Languages,14
+858,"A Student Guide to Academic Writing, Volume 3",Languages,7
+859,Academic Writing Explained,Languages,14
+860,"Academic Writing Explained, Volume 2",Languages,14
+861,"Academic Writing Explained, Volume 3",Languages,14
+862,Principles of Academic Writing,Languages,14
+863,"Principles of Academic Writing, Volume 2",Languages,14
+864,"Principles of Academic Writing, Volume 3",Languages,14
+865,Modern Academic Writing,Languages,7
+866,"Modern Academic Writing, Volume 2",Languages,14
+867,"Modern Academic Writing, Volume 3",Languages,7
+868,Academic Writing Workbook,Languages,7
+869,"Academic Writing Workbook, Volume 2",Languages,14
+870,"Academic Writing Workbook, Volume 3",Languages,7
+871,Introduction to Khmer Literature,Languages,7
+872,"Introduction to Khmer Literature, Volume 2",Languages,7
+873,"Introduction to Khmer Literature, Volume 3",Languages,14
+874,Khmer Literature: Theory and Practice,Languages,14
+875,"Khmer Literature: Theory and Practice, Volume 2",Languages,7
+876,"Khmer Literature: Theory and Practice, Volume 3",Languages,7
+877,Essentials of Khmer Literature,Languages,14
+878,"Essentials of Khmer Literature, Volume 2",Languages,7
+879,"Essentials of Khmer Literature, Volume 3",Languages,14
+880,Khmer Literature in Southeast Asia,Languages,7
+881,"Khmer Literature in Southeast Asia, Volume 2",Languages,7
+882,"Khmer Literature in Southeast Asia, Volume 3",Languages,14
+883,Advanced Khmer Literature,Languages,14
+884,"Advanced Khmer Literature, Volume 2",Languages,7
+885,"Advanced Khmer Literature, Volume 3",Languages,14
+886,A Student Guide to Khmer Literature,Languages,14
+887,"A Student Guide to Khmer Literature, Volume 2",Languages,7
+888,"A Student Guide to Khmer Literature, Volume 3",Languages,7
+889,Khmer Literature Explained,Languages,14
+890,"Khmer Literature Explained, Volume 2",Languages,14
+891,"Khmer Literature Explained, Volume 3",Languages,14
+892,Principles of Khmer Literature,Languages,14
+893,"Principles of Khmer Literature, Volume 2",Languages,7
+894,"Principles of Khmer Literature, Volume 3",Languages,14
+895,Modern Khmer Literature,Languages,7
+896,"Modern Khmer Literature, Volume 2",Languages,7
+897,"Modern Khmer Literature, Volume 3",Languages,7
+898,Khmer Literature Workbook,Languages,7
+899,"Khmer Literature Workbook, Volume 2",Languages,14
+900,"Khmer Literature Workbook, Volume 3",Languages,7
+901,Introduction to Chinese,Languages,14
+902,"Introduction to Chinese, Volume 2",Languages,7
+903,"Introduction to Chinese, Volume 3",Languages,7
+904,Chinese: Theory and Practice,Languages,14
+905,"Chinese: Theory and Practice, Volume 2",Languages,7
+906,"Chinese: Theory and Practice, Volume 3",Languages,14
+907,Essentials of Chinese,Languages,14
+908,"Essentials of Chinese, Volume 2",Languages,14
+909,"Essentials of Chinese, Volume 3",Languages,7
+910,Chinese in Southeast Asia,Languages,14
+911,"Chinese in Southeast Asia, Volume 2",Languages,14
+912,"Chinese in Southeast Asia, Volume 3",Languages,14
+913,Advanced Chinese,Languages,7
+914,"Advanced Chinese, Volume 2",Languages,7
+915,"Advanced Chinese, Volume 3",Languages,7
+916,A Student Guide to Chinese,Languages,7
+917,"A Student Guide to Chinese, Volume 2",Languages,14
+918,"A Student Guide to Chinese, Volume 3",Languages,14
+919,Chinese Explained,Languages,7
+920,"Chinese Explained, Volume 2",Languages,7
+921,"Chinese Explained, Volume 3",Languages,14
+922,Principles of Chinese,Languages,14
+923,"Principles of Chinese, Volume 2",Languages,14
+924,"Principles of Chinese, Volume 3",Languages,14
+925,Modern Chinese,Languages,14
+926,"Modern Chinese, Volume 2",Languages,14
+927,"Modern Chinese, Volume 3",Languages,7
+928,Chinese Workbook,Languages,14
+929,"Chinese Workbook, Volume 2",Languages,14
+930,"Chinese Workbook, Volume 3",Languages,14
+931,Introduction to Public Speaking,Languages,7
+932,"Introduction to Public Speaking, Volume 2",Languages,7
+933,"Introduction to Public Speaking, Volume 3",Languages,7
+934,Public Speaking: Theory and Practice,Languages,14
+935,"Public Speaking: Theory and Practice, Volume 2",Languages,7
+936,"Public Speaking: Theory and Practice, Volume 3",Languages,7
+937,Essentials of Public Speaking,Languages,14
+938,"Essentials of Public Speaking, Volume 2",Languages,7
+939,"Essentials of Public Speaking, Volume 3",Languages,14
+940,Public Speaking in Southeast Asia,Languages,14
+941,"Public Speaking in Southeast Asia, Volume 2",Languages,14
+942,"Public Speaking in Southeast Asia, Volume 3",Languages,7
+943,Advanced Public Speaking,Languages,14
+944,"Advanced Public Speaking, Volume 2",Languages,14
+945,"Advanced Public Speaking, Volume 3",Languages,14
+946,A Student Guide to Public Speaking,Languages,7
+947,"A Student Guide to Public Speaking, Volume 2",Languages,7
+948,"A Student Guide to Public Speaking, Volume 3",Languages,14
+949,Public Speaking Explained,Languages,14
+950,"Public Speaking Explained, Volume 2",Languages,14
+951,"Public Speaking Explained, Volume 3",Languages,14
+952,Principles of Public Speaking,Languages,7
+953,"Principles of Public Speaking, Volume 2",Languages,14
+954,"Principles of Public Speaking, Volume 3",Languages,7
+955,Modern Public Speaking,Languages,14
+956,"Modern Public Speaking, Volume 2",Languages,14
+957,"Modern Public Speaking, Volume 3",Languages,7
+958,Public Speaking Workbook,Languages,7
+959,"Public Speaking Workbook, Volume 2",Languages,7
+960,"Public Speaking Workbook, Volume 3",Languages,14
+961,Introduction to Teaching Methods,Education,14
+962,"Introduction to Teaching Methods, Volume 2",Education,14
+963,"Introduction to Teaching Methods, Volume 3",Education,7
+964,Teaching Methods: Theory and Practice,Education,7
+965,"Teaching Methods: Theory and Practice, Volume 2",Education,14
+966,"Teaching Methods: Theory and Practice, Volume 3",Education,7
+967,Essentials of Teaching Methods,Education,14
+968,"Essentials of Teaching Methods, Volume 2",Education,14
+969,"Essentials of Teaching Methods, Volume 3",Education,7
+970,Teaching Methods in Southeast Asia,Education,7
+971,"Teaching Methods in Southeast Asia, Volume 2",Education,14
+972,"Teaching Methods in Southeast Asia, Volume 3",Education,14
+973,Advanced Teaching Methods,Education,7
+974,"Advanced Teaching Methods, Volume 2",Education,7
+975,"Advanced Teaching Methods, Volume 3",Education,7
+976,A Student Guide to Teaching Methods,Education,14
+977,"A Student Guide to Teaching Methods, Volume 2",Education,7
+978,"A Student Guide to Teaching Methods, Volume 3",Education,7
+979,Teaching Methods Explained,Education,7
+980,"Teaching Methods Explained, Volume 2",Education,14
+981,"Teaching Methods Explained, Volume 3",Education,14
+982,Principles of Teaching Methods,Education,14
+983,"Principles of Teaching Methods, Volume 2",Education,7
+984,"Principles of Teaching Methods, Volume 3",Education,14
+985,Modern Teaching Methods,Education,14
+986,"Modern Teaching Methods, Volume 2",Education,7
+987,"Modern Teaching Methods, Volume 3",Education,14
+988,Teaching Methods Workbook,Education,14
+989,"Teaching Methods Workbook, Volume 2",Education,7
+990,"Teaching Methods Workbook, Volume 3",Education,14
+991,Introduction to Child Psychology,Education,7
+992,"Introduction to Child Psychology, Volume 2",Education,7
+993,"Introduction to Child Psychology, Volume 3",Education,14
+994,Child Psychology: Theory and Practice,Education,7
+995,"Child Psychology: Theory and Practice, Volume 2",Education,14
+996,"Child Psychology: Theory and Practice, Volume 3",Education,14
+997,Essentials of Child Psychology,Education,14
+998,"Essentials of Child Psychology, Volume 2",Education,7
+999,"Essentials of Child Psychology, Volume 3",Education,7
+1000,Child Psychology in Southeast Asia,Education,14
+1001,"Child Psychology in Southeast Asia, Volume 2",Education,14
+1002,"Child Psychology in Southeast Asia, Volume 3",Education,7
+1003,Advanced Child Psychology,Education,14
+1004,"Advanced Child Psychology, Volume 2",Education,14
+1005,"Advanced Child Psychology, Volume 3",Education,14
+1006,A Student Guide to Child Psychology,Education,7
+1007,"A Student Guide to Child Psychology, Volume 2",Education,7
+1008,"A Student Guide to Child Psychology, Volume 3",Education,7
+1009,Child Psychology Explained,Education,7
+1010,"Child Psychology Explained, Volume 2",Education,7
+1011,"Child Psychology Explained, Volume 3",Education,7
+1012,Principles of Child Psychology,Education,14
+1013,"Principles of Child Psychology, Volume 2",Education,14
+1014,"Principles of Child Psychology, Volume 3",Education,14
+1015,Modern Child Psychology,Education,14
+1016,"Modern Child Psychology, Volume 2",Education,14
+1017,"Modern Child Psychology, Volume 3",Education,7
+1018,Child Psychology Workbook,Education,7
+1019,"Child Psychology Workbook, Volume 2",Education,14
+1020,"Child Psychology Workbook, Volume 3",Education,14
+1021,Introduction to Curriculum Design,Education,7
+1022,"Introduction to Curriculum Design, Volume 2",Education,14
+1023,"Introduction to Curriculum Design, Volume 3",Education,7
+1024,Curriculum Design: Theory and Practice,Education,7
+1025,"Curriculum Design: Theory and Practice, Volume 2",Education,14
+1026,"Curriculum Design: Theory and Practice, Volume 3",Education,7
+1027,Essentials of Curriculum Design,Education,7
+1028,"Essentials of Curriculum Design, Volume 2",Education,14
+1029,"Essentials of Curriculum Design, Volume 3",Education,7
+1030,Curriculum Design in Southeast Asia,Education,14
+1031,"Curriculum Design in Southeast Asia, Volume 2",Education,14
+1032,"Curriculum Design in Southeast Asia, Volume 3",Education,14
+1033,Advanced Curriculum Design,Education,7
+1034,"Advanced Curriculum Design, Volume 2",Education,14
+1035,"Advanced Curriculum Design, Volume 3",Education,7
+1036,A Student Guide to Curriculum Design,Education,7
+1037,"A Student Guide to Curriculum Design, Volume 2",Education,14
+1038,"A Student Guide to Curriculum Design, Volume 3",Education,14
+1039,Curriculum Design Explained,Education,14
+1040,"Curriculum Design Explained, Volume 2",Education,7
+1041,"Curriculum Design Explained, Volume 3",Education,7
+1042,Principles of Curriculum Design,Education,14
+1043,"Principles of Curriculum Design, Volume 2",Education,14
+1044,"Principles of Curriculum Design, Volume 3",Education,14
+1045,Modern Curriculum Design,Education,14
+1046,"Modern Curriculum Design, Volume 2",Education,14
+1047,"Modern Curriculum Design, Volume 3",Education,14
+1048,Curriculum Design Workbook,Education,7
+1049,"Curriculum Design Workbook, Volume 2",Education,7
+1050,"Curriculum Design Workbook, Volume 3",Education,7
+1051,Introduction to Assessment,Education,7
+1052,"Introduction to Assessment, Volume 2",Education,7
+1053,"Introduction to Assessment, Volume 3",Education,14
+1054,Assessment: Theory and Practice,Education,7
+1055,"Assessment: Theory and Practice, Volume 2",Education,14
+1056,"Assessment: Theory and Practice, Volume 3",Education,14
+1057,Essentials of Assessment,Education,7
+1058,"Essentials of Assessment, Volume 2",Education,14
+1059,"Essentials of Assessment, Volume 3",Education,14
+1060,Assessment in Southeast Asia,Education,14
+1061,"Assessment in Southeast Asia, Volume 2",Education,7
+1062,"Assessment in Southeast Asia, Volume 3",Education,7
+1063,Advanced Assessment,Education,14
+1064,"Advanced Assessment, Volume 2",Education,7
+1065,"Advanced Assessment, Volume 3",Education,14
+1066,A Student Guide to Assessment,Education,14
+1067,"A Student Guide to Assessment, Volume 2",Education,7
+1068,"A Student Guide to Assessment, Volume 3",Education,14
+1069,Assessment Explained,Education,14
+1070,"Assessment Explained, Volume 2",Education,14
+1071,"Assessment Explained, Volume 3",Education,7
+1072,Principles of Assessment,Education,14
+1073,"Principles of Assessment, Volume 2",Education,7
+1074,"Principles of Assessment, Volume 3",Education,7
+1075,Modern Assessment,Education,7
+1076,"Modern Assessment, Volume 2",Education,14
+1077,"Modern Assessment, Volume 3",Education,7
+1078,Assessment Workbook,Education,7
+1079,"Assessment Workbook, Volume 2",Education,14
+1080,"Assessment Workbook, Volume 3",Education,14
+1081,Introduction to Architecture,Design,7
+1082,"Introduction to Architecture, Volume 2",Design,7
+1083,"Introduction to Architecture, Volume 3",Design,7
+1084,Architecture: Theory and Practice,Design,7
+1085,"Architecture: Theory and Practice, Volume 2",Design,14
+1086,"Architecture: Theory and Practice, Volume 3",Design,14
+1087,Essentials of Architecture,Design,14
+1088,"Essentials of Architecture, Volume 2",Design,14
+1089,"Essentials of Architecture, Volume 3",Design,14
+1090,Architecture in Southeast Asia,Design,14
+1091,"Architecture in Southeast Asia, Volume 2",Design,14
+1092,"Architecture in Southeast Asia, Volume 3",Design,7
+1093,Advanced Architecture,Design,14
+1094,"Advanced Architecture, Volume 2",Design,7
+1095,"Advanced Architecture, Volume 3",Design,7
+1096,A Student Guide to Architecture,Design,14
+1097,"A Student Guide to Architecture, Volume 2",Design,14
+1098,"A Student Guide to Architecture, Volume 3",Design,14
+1099,Architecture Explained,Design,7
+1100,"Architecture Explained, Volume 2",Design,7
+1101,"Architecture Explained, Volume 3",Design,14
+1102,Principles of Architecture,Design,7
+1103,"Principles of Architecture, Volume 2",Design,14
+1104,"Principles of Architecture, Volume 3",Design,14
+1105,Modern Architecture,Design,7
+1106,"Modern Architecture, Volume 2",Design,7
+1107,"Modern Architecture, Volume 3",Design,7
+1108,Architecture Workbook,Design,14
+1109,"Architecture Workbook, Volume 2",Design,14
+1110,"Architecture Workbook, Volume 3",Design,14
+1111,Introduction to Drawing,Design,7
+1112,"Introduction to Drawing, Volume 2",Design,14
+1113,"Introduction to Drawing, Volume 3",Design,7
+1114,Drawing: Theory and Practice,Design,7
+1115,"Drawing: Theory and Practice, Volume 2",Design,7
+1116,"Drawing: Theory and Practice, Volume 3",Design,7
+1117,Essentials of Drawing,Design,7
+1118,"Essentials of Drawing, Volume 2",Design,7
+1119,"Essentials of Drawing, Volume 3",Design,7
+1120,Drawing in Southeast Asia,Design,14
+1121,"Drawing in Southeast Asia, Volume 2",Design,7
+1122,"Drawing in Southeast Asia, Volume 3",Design,14
+1123,Advanced Drawing,Design,7
+1124,"Advanced Drawing, Volume 2",Design,7
+1125,"Advanced Drawing, Volume 3",Design,7
+1126,A Student Guide to Drawing,Design,7
+1127,"A Student Guide to Drawing, Volume 2",Design,14
+1128,"A Student Guide to Drawing, Volume 3",Design,7
+1129,Drawing Explained,Design,14
+1130,"Drawing Explained, Volume 2",Design,7
+1131,"Drawing Explained, Volume 3",Design,14
+1132,Principles of Drawing,Design,14
+1133,"Principles of Drawing, Volume 2",Design,14
+1134,"Principles of Drawing, Volume 3",Design,7
+1135,Modern Drawing,Design,7
+1136,"Modern Drawing, Volume 2",Design,14
+1137,"Modern Drawing, Volume 3",Design,14
+1138,Drawing Workbook,Design,7
+1139,"Drawing Workbook, Volume 2",Design,14
+1140,"Drawing Workbook, Volume 3",Design,14
+1141,Introduction to Urban Planning,Design,14
+1142,"Introduction to Urban Planning, Volume 2",Design,14
+1143,"Introduction to Urban Planning, Volume 3",Design,14
+1144,Urban Planning: Theory and Practice,Design,14
+1145,"Urban Planning: Theory and Practice, Volume 2",Design,7
+1146,"Urban Planning: Theory and Practice, Volume 3",Design,14
+1147,Essentials of Urban Planning,Design,7
+1148,"Essentials of Urban Planning, Volume 2",Design,7
+1149,"Essentials of Urban Planning, Volume 3",Design,7
+1150,Urban Planning in Southeast Asia,Design,14
+1151,"Urban Planning in Southeast Asia, Volume 2",Design,7
+1152,"Urban Planning in Southeast Asia, Volume 3",Design,14
+1153,Advanced Urban Planning,Design,14
+1154,"Advanced Urban Planning, Volume 2",Design,14
+1155,"Advanced Urban Planning, Volume 3",Design,14
+1156,A Student Guide to Urban Planning,Design,7
+1157,"A Student Guide to Urban Planning, Volume 2",Design,14
+1158,"A Student Guide to Urban Planning, Volume 3",Design,7
+1159,Urban Planning Explained,Design,14
+1160,"Urban Planning Explained, Volume 2",Design,7
+1161,"Urban Planning Explained, Volume 3",Design,14
+1162,Principles of Urban Planning,Design,7
+1163,"Principles of Urban Planning, Volume 2",Design,7
+1164,"Principles of Urban Planning, Volume 3",Design,7
+1165,Modern Urban Planning,Design,14
+1166,"Modern Urban Planning, Volume 2",Design,14
+1167,"Modern Urban Planning, Volume 3",Design,14
+1168,Urban Planning Workbook,Design,7
+1169,"Urban Planning Workbook, Volume 2",Design,14
+1170,"Urban Planning Workbook, Volume 3",Design,7
+1171,Introduction to Interior Design,Design,14
+1172,"Introduction to Interior Design, Volume 2",Design,14
+1173,"Introduction to Interior Design, Volume 3",Design,7
+1174,Interior Design: Theory and Practice,Design,7
+1175,"Interior Design: Theory and Practice, Volume 2",Design,14
+1176,"Interior Design: Theory and Practice, Volume 3",Design,14
+1177,Essentials of Interior Design,Design,14
+1178,"Essentials of Interior Design, Volume 2",Design,7
+1179,"Essentials of Interior Design, Volume 3",Design,14
+1180,Interior Design in Southeast Asia,Design,14
+1181,"Interior Design in Southeast Asia, Volume 2",Design,14
+1182,"Interior Design in Southeast Asia, Volume 3",Design,14
+1183,Advanced Interior Design,Design,14
+1184,"Advanced Interior Design, Volume 2",Design,14
+1185,"Advanced Interior Design, Volume 3",Design,14
+1186,A Student Guide to Interior Design,Design,14
+1187,"A Student Guide to Interior Design, Volume 2",Design,7
+1188,"A Student Guide to Interior Design, Volume 3",Design,14
+1189,Interior Design Explained,Design,14
+1190,"Interior Design Explained, Volume 2",Design,14
+1191,"Interior Design Explained, Volume 3",Design,14
+1192,Principles of Interior Design,Design,14
+1193,"Principles of Interior Design, Volume 2",Design,14
+1194,"Principles of Interior Design, Volume 3",Design,7
+1195,Modern Interior Design,Design,7
+1196,"Modern Interior Design, Volume 2",Design,7
+1197,"Modern Interior Design, Volume 3",Design,14
+1198,Interior Design Workbook,Design,14
+1199,"Interior Design Workbook, Volume 2",Design,7
+1200,"Interior Design Workbook, Volume 3",Design,7
+1201,Introduction to Short Stories,Fiction,14
+1202,"Introduction to Short Stories, Volume 2",Fiction,14
+1203,"Introduction to Short Stories, Volume 3",Fiction,14
+1204,Short Stories: Theory and Practice,Fiction,14
+1205,"Short Stories: Theory and Practice, Volume 2",Fiction,14
+1206,"Short Stories: Theory and Practice, Volume 3",Fiction,14
+1207,Essentials of Short Stories,Fiction,14
+1208,"Essentials of Short Stories, Volume 2",Fiction,14
+1209,"Essentials of Short Stories, Volume 3",Fiction,14
+1210,Short Stories in Southeast Asia,Fiction,14
+1211,"Short Stories in Southeast Asia, Volume 2",Fiction,14
+1212,"Short Stories in Southeast Asia, Volume 3",Fiction,14
+1213,Advanced Short Stories,Fiction,14
+1214,"Advanced Short Stories, Volume 2",Fiction,14
+1215,"Advanced Short Stories, Volume 3",Fiction,14
+1216,A Student Guide to Short Stories,Fiction,14
+1217,"A Student Guide to Short Stories, Volume 2",Fiction,14
+1218,"A Student Guide to Short Stories, Volume 3",Fiction,14
+1219,Short Stories Explained,Fiction,14
+1220,"Short Stories Explained, Volume 2",Fiction,14
+1221,"Short Stories Explained, Volume 3",Fiction,14
+1222,Principles of Short Stories,Fiction,14
+1223,"Principles of Short Stories, Volume 2",Fiction,14
+1224,"Principles of Short Stories, Volume 3",Fiction,14
+1225,Modern Short Stories,Fiction,14
+1226,"Modern Short Stories, Volume 2",Fiction,14
+1227,"Modern Short Stories, Volume 3",Fiction,14
+1228,Short Stories Workbook,Fiction,14
+1229,"Short Stories Workbook, Volume 2",Fiction,14
+1230,"Short Stories Workbook, Volume 3",Fiction,14
+1231,Introduction to Novels,Fiction,14
+1232,"Introduction to Novels, Volume 2",Fiction,14
+1233,"Introduction to Novels, Volume 3",Fiction,14
+1234,Novels: Theory and Practice,Fiction,14
+1235,"Novels: Theory and Practice, Volume 2",Fiction,14
+1236,"Novels: Theory and Practice, Volume 3",Fiction,14
+1237,Essentials of Novels,Fiction,14
+1238,"Essentials of Novels, Volume 2",Fiction,14
+1239,"Essentials of Novels, Volume 3",Fiction,14
+1240,Novels in Southeast Asia,Fiction,14
+1241,"Novels in Southeast Asia, Volume 2",Fiction,14
+1242,"Novels in Southeast Asia, Volume 3",Fiction,14
+1243,Advanced Novels,Fiction,14
+1244,"Advanced Novels, Volume 2",Fiction,14
+1245,"Advanced Novels, Volume 3",Fiction,14
+1246,A Student Guide to Novels,Fiction,14
+1247,"A Student Guide to Novels, Volume 2",Fiction,14
+1248,"A Student Guide to Novels, Volume 3",Fiction,14
+1249,Novels Explained,Fiction,14
+1250,"Novels Explained, Volume 2",Fiction,14
+1251,"Novels Explained, Volume 3",Fiction,14
+1252,Principles of Novels,Fiction,14
+1253,"Principles of Novels, Volume 2",Fiction,14
+1254,"Principles of Novels, Volume 3",Fiction,14
+1255,Modern Novels,Fiction,14
+1256,"Modern Novels, Volume 2",Fiction,14
+1257,"Modern Novels, Volume 3",Fiction,14
+1258,Novels Workbook,Fiction,14
+1259,"Novels Workbook, Volume 2",Fiction,14
+1260,"Novels Workbook, Volume 3",Fiction,14
+1261,Introduction to Folk Tales,Fiction,14
+1262,"Introduction to Folk Tales, Volume 2",Fiction,14
+1263,"Introduction to Folk Tales, Volume 3",Fiction,14
+1264,Folk Tales: Theory and Practice,Fiction,14
+1265,"Folk Tales: Theory and Practice, Volume 2",Fiction,14
+1266,"Folk Tales: Theory and Practice, Volume 3",Fiction,14
+1267,Essentials of Folk Tales,Fiction,14
+1268,"Essentials of Folk Tales, Volume 2",Fiction,14
+1269,"Essentials of Folk Tales, Volume 3",Fiction,14
+1270,Folk Tales in Southeast Asia,Fiction,14
+1271,"Folk Tales in Southeast Asia, Volume 2",Fiction,14
+1272,"Folk Tales in Southeast Asia, Volume 3",Fiction,14
+1273,Advanced Folk Tales,Fiction,14
+1274,"Advanced Folk Tales, Volume 2",Fiction,14
+1275,"Advanced Folk Tales, Volume 3",Fiction,14
+1276,A Student Guide to Folk Tales,Fiction,14
+1277,"A Student Guide to Folk Tales, Volume 2",Fiction,14
+1278,"A Student Guide to Folk Tales, Volume 3",Fiction,14
+1279,Folk Tales Explained,Fiction,14
+1280,"Folk Tales Explained, Volume 2",Fiction,14
+1281,"Folk Tales Explained, Volume 3",Fiction,14
+1282,Principles of Folk Tales,Fiction,14
+1283,"Principles of Folk Tales, Volume 2",Fiction,14
+1284,"Principles of Folk Tales, Volume 3",Fiction,14
+1285,Modern Folk Tales,Fiction,14
+1286,"Modern Folk Tales, Volume 2",Fiction,14
+1287,"Modern Folk Tales, Volume 3",Fiction,14
+1288,Folk Tales Workbook,Fiction,14
+1289,"Folk Tales Workbook, Volume 2",Fiction,14
+1290,"Folk Tales Workbook, Volume 3",Fiction,14
+1291,Introduction to Mystery Stories,Fiction,14
+1292,"Introduction to Mystery Stories, Volume 2",Fiction,14
+1293,"Introduction to Mystery Stories, Volume 3",Fiction,14
+1294,Mystery Stories: Theory and Practice,Fiction,14
+1295,"Mystery Stories: Theory and Practice, Volume 2",Fiction,14
+1296,"Mystery Stories: Theory and Practice, Volume 3",Fiction,14
+1297,Essentials of Mystery Stories,Fiction,14
+1298,"Essentials of Mystery Stories, Volume 2",Fiction,14
+1299,"Essentials of Mystery Stories, Volume 3",Fiction,14
+1300,Mystery Stories in Southeast Asia,Fiction,14
+1301,"Mystery Stories in Southeast Asia, Volume 2",Fiction,14
+1302,"Mystery Stories in Southeast Asia, Volume 3",Fiction,14
+1303,Advanced Mystery Stories,Fiction,14
+1304,"Advanced Mystery Stories, Volume 2",Fiction,14
+1305,"Advanced Mystery Stories, Volume 3",Fiction,14
+1306,A Student Guide to Mystery Stories,Fiction,14
+1307,"A Student Guide to Mystery Stories, Volume 2",Fiction,14
+1308,"A Student Guide to Mystery Stories, Volume 3",Fiction,14
+1309,Mystery Stories Explained,Fiction,14
+1310,"Mystery Stories Explained, Volume 2",Fiction,14
+1311,"Mystery Stories Explained, Volume 3",Fiction,14
+1312,Principles of Mystery Stories,Fiction,14
+1313,"Principles of Mystery Stories, Volume 2",Fiction,14
+1314,"Principles of Mystery Stories, Volume 3",Fiction,14
+1315,Modern Mystery Stories,Fiction,14
+1316,"Modern Mystery Stories, Volume 2",Fiction,14
+1317,"Modern Mystery Stories, Volume 3",Fiction,14
+1318,Mystery Stories Workbook,Fiction,14
+1319,"Mystery Stories Workbook, Volume 2",Fiction,14
+1320,"Mystery Stories Workbook, Volume 3",Fiction,14
